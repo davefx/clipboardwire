@@ -4,6 +4,8 @@ services:
     restart: unless-stopped
     env_file: .env
     environment:
+      PUID: 1001
+      PGID: 1001
       CLIPBOARDWIRE_BIND: "0.0.0.0:8484"
       # CLIPBOARDWIRE_MAX_CONNS: "64"
       # CLIPBOARDWIRE_MAX_FRAME: "10485760"
